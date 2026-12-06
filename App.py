@@ -24,4 +24,3 @@ def health():
 
 if __name__ == "__main__":
     # Local development only. For production, use a WSGI server such as gunicorn.
-    app.run(host="127.0.0.1", port=5000, debug=True)
