@@ -19,7 +19,6 @@ def network_status():
         "checked_at": datetime.now(timezone.utc).isoformat()
     })
 
-@app.get("/health")
 def health():
     return jsonify({"ok": True, "service": "dread-web", "network": "concept"})
 
