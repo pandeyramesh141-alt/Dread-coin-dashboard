@@ -1,10 +1,4 @@
 
-from flask import Flask, jsonify, render_template
-from datetime import datetime, timezone
-
-app = Flask(__name__)
-
-# Demo values only. Replace with data from a real node/RPC before launch.
 NETWORK = {
     "name": "DREAD",
     "status": "CONCEPT",
