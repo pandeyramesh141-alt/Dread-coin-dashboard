@@ -13,7 +13,6 @@ NETWORK = {
 def home():
     return render_template("index.html", network=NETWORK)
 
-@app.get("/api/network")
 def network_status():
     return jsonify({
         **NETWORK,
