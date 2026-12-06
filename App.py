@@ -21,6 +21,3 @@ def network_status():
 
 def health():
     return jsonify({"ok": True, "service": "dread-web", "network": "concept"})
-
-if __name__ == "__main__":
-    # Local development only. For production, use a WSGI server such as gunicorn.
