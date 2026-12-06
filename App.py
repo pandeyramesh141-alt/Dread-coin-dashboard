@@ -10,7 +10,6 @@ NETWORK = {
     "notice": "Demonstration data — no live mainnet is connected."
 }
 
-@app.get("/")
 def home():
     return render_template("index.html", network=NETWORK)
 
