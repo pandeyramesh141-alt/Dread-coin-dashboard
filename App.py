@@ -2,9 +2,9 @@ import streamlit as st
 st.title("dread")
 st.markdown("welcome to your crypto dashboard")
 import pandas as pd
-st.df= pd.Data_Frame([10,20,15])
+df = pd.DataFrame([10,20,15])
 st.line_chart(df)
 st.header("market over-dread coin")
-st.markdown("<span style='color:red;'>")
+st.markdown("dreadcoin/<span style='color:red;dreadcoin/'>")
 st.metric("coin price",100)
 st.slider("select range",0,100)
