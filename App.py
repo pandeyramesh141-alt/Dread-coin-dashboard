@@ -1,4 +1,4 @@
-import streamlite as st
+import streamlit as st
 st.tiltle("dread")
 st.markdown("welcome to your crypto dashboard")
 import pandas as pd
