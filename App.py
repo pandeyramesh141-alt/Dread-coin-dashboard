@@ -1,5 +1,5 @@
 import streamlit as st
-st.tiltle("dread")
+st.title("dread")
 st.markdown("welcome to your crypto dashboard")
 import pandas as pd
 st.df= pd.Data_Frame([10,20,15])
